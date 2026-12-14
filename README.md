@@ -1,5 +1,9 @@
 # SLIPGLAZE — Ceramic Kiln Turn-Based Tactics (2.5D Isometric Edition)
 
+[![make.fun](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
+[![Rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/Regian1117/slipglaze-tactics-20261213/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
+[![Reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/Regian1117/slipglaze-tactics-20261213/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
+
 **Bake wet clay into walls; sealed gates reshape tomorrow.**
 
 SLIPGLAZE is a completely offline desktop-browser 2.5D isometric turn-based tactics game built for Node 22 and modern ES Modules with zero external dependencies or network calls.
@@ -18,7 +22,7 @@ Organized cleanly around an ordered Top-12 pure-leaf engine and presentation sta
 - **Slots #1–#6 (`core/`)**: `grid-moves-ranges-turn-order`, `enemy-force-and-map-victory`, `24-maps-10-terrains-change-plan`, `elevation-flank-cover-positioning`, `12-classes-24-combo-abilities`, `8-shatter-chains-14-kiln-doctrines`.
 - **Slots #7–#10 (`feel/` & `audio/`)**: `move-damage-preview-forecast`, `why-shot-missed-audit`, `clean-turn-resolution-juice`, `kiln-tactics-foley-audio`.
 - **Slots #11–#12 (`render/`)**: `readable-grid-distinct-silhouettes`, `clear-range-overlay-never-hides-board`.
-- **Interactive Chrome, Picking & Content Catalog**: `render/isometricPicking.js`, `ui/` (`tacticalLoopController`, `tacticalRailHud`, `campaignOverlayView`, `inputController`, `shotDirector`, `shotScenarioFixtures`), and `catalog/catalogRegistry.js`.
+- **Interactive Chrome, Picking & Consolidated Catalog**: `render/isometricPicking.js`, `ui/` (`tacticalLoopController`, `tacticalRailHud`, `campaignOverlayView`, `inputController`), `dev/` (`shotDirector`, `shotScenarioFixtures`), `steward/tacticsStewardBot.js`, and `catalog/catalogRegistry.js` (`14` consolidated domain catalogs).
 
 ## Controls
 - **Mouse Hover / Click / Touch**: Inspect tile forecast, move unit, or execute ability over isometric diamond picking.
@@ -33,4 +37,4 @@ Organized cleanly around an ordered Top-12 pure-leaf engine and presentation sta
 ```bash
 node serve.ts
 ```
-Open `http://localhost:8080` for live Sector 3 gameplay, or append `?shot=1` through `?shot=4` for the 4-shot climax showcase views (`shots.json`).
+Open `http://localhost:8080` for live Sector 1 Turn-1 gameplay, or append `?shot=1` through `?shot=4` for the 4-shot climax showcase views (`shots.json`).
